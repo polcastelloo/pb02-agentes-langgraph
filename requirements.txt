@@ -1,0 +1,18 @@
+# --- LLM / embeddings / generación (Gemini) ---
+google-genai
+python-dotenv
+
+# --- RAG: base vectorial y chunking ---
+chromadb
+langchain-text-splitters
+
+# --- Agente / orquestación ---
+langgraph
+
+# --- Interfaz ---
+streamlit
+
+# --- Datos (corpus RAG) ---
+pandas
+numpy
+beautifulsoup4
